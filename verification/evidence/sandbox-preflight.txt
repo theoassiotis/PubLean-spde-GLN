@@ -1,0 +1,6 @@
+bwrap: Can't create file /run/user: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+bwrap: setting up uid map: Read-only file system
+error: Child exited with 1
+Resolving dependencies

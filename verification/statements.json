@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "paper": "Theorem 1.4",
+      "declaration": "GLNComparator.theorem14",
+      "signature": "theorem theorem14 (θ : ℝ) :\n  ∃ finite : FiniteFamily WPlus,\n    specifiesFiniteLaws (fun x => x.1) (fun x => glFiniteDrift θ x.1) (fun x => x.1) finite ∧\n    (∃! X : PathFamily UpsilonPlus, isFellerDiffusion X ∧ glEnhancedPathLimit finite X) ∧\n    ∀ X : PathFamily UpsilonPlus, isFellerDiffusion X → glEnhancedPathLimit finite X →\n      (∀ v : UpsilonPlus, strictPositive v.1.1 →\n        (∀ᵐ p ∂(X v : Measure (Path UpsilonPlus)), ∀ t, strictPositive (p t).1.1) ∧\n        solvesSDE (X v) (fun u => u.1.1) (fun u => u.1.1) (glParticleDrift θ) ∧\n        exponentialBrownianGibbs (X v)) ∧\n      ∃ G : UpsilonPlus → PathLaw LPPlus, glEntirePathLimit finite X G ∧\n        ∃ K : Time → Kernel LPPlus LPPlus, (∀ t, IsMarkovKernel (K t)) ∧\n          (∀ v, isMarkovLaw K (G v) ∧ solvesSPDE Subtype.val (G v) (glDrift θ) 1) ∧\n          (θ < 0 → ∃ μ : ProbabilityMeasure LPPlus, isConstantOneLaw μ ∧\n            ∀ v, Tendsto (evaluationLaw (G v)) atTop (𝓝 μ))",
+      "signature_token_sha256": "fdc0bc248383f4ee6e4e7ffa19281e97b184d9f1f3e3375300cc16d3911f8219",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Definition 1.3 and (3)–(7)",
+      "declaration": "GLNComparator.matrixIdentification",
+      "signature": "theorem matrixIdentification (θ : ℝ) :\n  ∃ finite : FiniteFamily WPlus,\n    specifiesFiniteLaws (fun x => x.1) (fun x => glFiniteDrift θ x.1) (fun x => x.1) finite ∧\n    finiteGLMatrixIdentification θ finite",
+      "signature_token_sha256": "19f24161c78a27cea2f7af898a29f020b92aa99cf02a96c7d8d2f3f24a29ffe2",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.6 (Rider–Valkó)",
+      "declaration": "GLNComparator.theorem16RiderValko",
+      "signature": "theorem theorem16RiderValko (ν : ℝ) :\n  ∃ finite : FiniteFamily WPlus,\n    specifiesFiniteLaws (fun x => x.1) (fun x => rvFiniteDrift ν x.1) (fun x => x.1) finite ∧\n    finiteRiderValkoInterior finite ∧\n    ∃ R : PathFamily LPPlus, entirePathLimit Subtype.val (fun x => x.1) finite R ∧\n      ∃ K : Time → Kernel LPPlus LPPlus, (∀ t, IsMarkovKernel (K t)) ∧\n        (∀ f, startsAt (R f) f ∧ isMarkovLaw K (R f) ∧ solvesSPDE Subtype.val (R f) (rvDrift ν) 1) ∧\n        (-1 < ν → ∃ (m : ProbabilityMeasure UpsilonPlus) (μ : ProbabilityMeasure LPPlus),\n          inverseBesselStateLaw (inverseBesselKernelPhysical ν) m ∧\n          graphLaw (fun v f => ∀ z, f.1.1 z = positiveProduct v z) m μ ∧\n          ∀ f, Tendsto (evaluationLaw (R f)) atTop (𝓝 μ))",
+      "signature_token_sha256": "dc6801218377eded58d72080347ad676f925e0032a389623d0c24034857de1b2",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.6 (Cauchy)",
+      "declaration": "GLNComparator.theorem16Cauchy",
+      "signature": "theorem theorem16Cauchy (s : ℂ) :\n  ∃ finite : FiniteFamily W,\n    specifiesFiniteLaws (fun x => x.1) (fun x => hpFiniteDrift s x.1)\n      (fun x => hpFiniteDiffusion x.1) finite ∧\n    finiteCauchyInterior finite ∧\n    ∃ H : PathFamily (LP (1 / 2)), entirePathLimit Subtype.val (fun x => x.1) finite H ∧\n      ∃ K : Time → Kernel (LP (1 / 2)) (LP (1 / 2)),\n        (∀ t, IsMarkovKernel (K t)) ∧\n        (∀ f, startsAt (H f) f ∧ isMarkovLaw K (H f) ∧ solvesSPDE Subtype.val (H f) (hpDrift s) 2) ∧\n        (s.im = 0 → -(1 / 2 : ℝ) < s.re →\n          ∃ (m : ProbabilityMeasure Upsilon) (μ : ProbabilityMeasure (LP (1 / 2))),\n            huaPickrellStateLaw (huaPickrellKernelFromOrbital s.re) m ∧\n            graphLaw (fun v f => ∀ z, f.1.1 z = signedProduct (1 / 2) v z) m μ ∧\n            ∀ f, Tendsto (evaluationLaw (H f)) atTop (𝓝 μ))",
+      "signature_token_sha256": "32e566ca15ea9259bf9dc88c04ea74667040f64fe4353621fb72b128c58990aa",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 1.8",
+      "declaration": "GLNComparator.proposition18",
+      "signature": "theorem proposition18 (s : ℂ) :\n  ∀ (finite : FiniteFamily W) (H : PathFamily (LP (1 / 2))),\n    specifiesFiniteLaws (fun x => x.1) (fun x => hpFiniteDrift s x.1)\n      (fun x => hpFiniteDiffusion x.1) finite →\n    entirePathLimit Subtype.val (fun x => x.1) finite H →\n    ∀ f, assumption17 (H f) →\n      ∀ M, isSPDEMartingale Subtype.val (H f) (hpDrift s) 2 M →\n        (∀ᵐ p ∂(H f : Measure (Path (LP (1 / 2)))), ∀ t,\n          gammaHP (p t).1 = gammaHP (p 0).1 - (deriv (M p t).1 0).re +\n            timeIntegral (fun r => 2 * (s.im - s.re * gammaHP (p r).1)) t) ∧\n        ∃ ν : PathLaw (HpJointState (1 / 2)),\n          graphLaw (fun p q => ∃ roots, obeysAssumption17 p roots ∧\n            ∀ t, (q t).1 = p t ∧ ∀ i, (q t).2 i = (roots t i)⁻¹) (H f) ν ∧\n          solvesSDE ν Prod.snd (fun v i => Real.sqrt 2 * v.2 i) (hpJointDrift s)",
+      "signature_token_sha256": "ec55dfd16fb2de8a18a36fc47896aac6b95842e0671a7f609d3ad412ad83b3a4",
+      "proof_status": "conditional",
+      "external_mathematical_hypotheses": [
+        "Assumption 1.7 on the specified Cauchy limit",
+        "the specified scale-two SPDE martingale"
+      ]
+    }
+  ],
+  "defining_sources": [
+    "GLNSpde/Draft/States.lean",
+    "GLNSpde/Draft/Processes.lean",
+    "GLNSpde/Draft/Gibbs.lean",
+    "GLNSpde/Draft/Equilibrium.lean",
+    "GLNSpde/Draft/Statements.lean",
+    "GLNSpde/Draft/Conditional.lean",
+    "GLNSpde/Draft/MatrixModel.lean",
+    "GLNSpde/Draft/Theorem16.lean"
+  ]
+}

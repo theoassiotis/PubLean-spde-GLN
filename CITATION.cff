@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "GL_N(C) Brownian motion and stochastic PDE on entire functions: Lean formalisation"
+authors:
+  - family-names: Assiotis
+    given-names: Theo
+  - family-names: Mirsajjadi
+    given-names: Zahra Sadat
+preferred-citation:
+  type: article
+  title: "GL_N(C) Brownian motion and stochastic PDE on entire functions"
+  authors:
+    - family-names: Assiotis
+      given-names: Theo
+    - family-names: Mirsajjadi
+      given-names: Zahra Sadat
+  year: 2026
+  url: "https://arxiv.org/abs/2605.06429v1"

@@ -1,0 +1,5 @@
+'GLNComparator.theorem14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNComparator.matrixIdentification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNComparator.theorem16RiderValko' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNComparator.theorem16Cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNComparator.proposition18' depends on axioms: [propext, Classical.choice, Quot.sound]

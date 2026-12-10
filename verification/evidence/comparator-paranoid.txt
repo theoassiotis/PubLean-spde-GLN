@@ -1,0 +1,28 @@
+Resolving dependencies
+Building Challenge
+warning: verification/comparator/Challenge.lean:12:8: declaration uses `sorry`
+warning: verification/comparator/Challenge.lean:28:8: declaration uses `sorry`
+warning: verification/comparator/Challenge.lean:34:8: declaration uses `sorry`
+warning: verification/comparator/Challenge.lean:47:8: declaration uses `sorry`
+warning: verification/comparator/Challenge.lean:63:8: declaration uses `sorry`
+Build completed successfully (3302 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, GLNComparator.theorem14, GLNComparator.matrixIdentification, GLNComparator.theorem16RiderValko, GLNComparator.theorem16Cauchy, GLNComparator.proposition18, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (6657 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, GLNComparator.theorem14, GLNComparator.matrixIdentification, GLNComparator.theorem16RiderValko, GLNComparator.theorem16Cauchy, GLNComparator.proposition18, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 101938 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 101941 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 101941 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

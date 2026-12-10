@@ -1,0 +1,8 @@
+check	exit_status
+comparator	0
+comparator-paranoid	0
+project-build	0
+challenge-elaboration	0
+solution-build	0
+solution-axioms	0
+solution-replay	0

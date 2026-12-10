@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GLNComparator.theorem14",
+    "GLNComparator.matrixIdentification",
+    "GLNComparator.theorem16RiderValko",
+    "GLNComparator.theorem16Cauchy",
+    "GLNComparator.proposition18"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

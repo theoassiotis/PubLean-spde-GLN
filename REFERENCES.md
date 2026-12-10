@@ -1,0 +1,12 @@
+# Mathematical references
+
+- T. Assiotis and Z. S. Mirsajjadi, *GL_N(C) Brownian motion and stochastic PDE on entire functions*, arXiv:2605.06429v1, 7 May 2026. The formalisation follows this version and the corrections recorded in this package. [Paper](https://arxiv.org/abs/2605.06429v1)
+- T. Assiotis and Z. S. Mirsajjadi, *ISDE with logarithmic interaction and characteristic polynomials*, arXiv:2408.00717v2. Its consistent-process convergence theory, finite and infinite Rider–Valkó dynamics, nonintersection estimates and signed Cauchy inputs are used through the bundled ISDE library. [Paper](https://arxiv.org/abs/2408.00717v2)
+- T. Assiotis, *Hua–Pickrell diffusions and Feller processes on the boundary of the graph of spectra*, Annales de l'Institut Henri Poincaré, Probabilités et Statistiques 56 (2020), 1251–1283. The finite dynamics, boundary semigroup and invariant-law infrastructure enter through the bundled Hua–Pickrell library.
+- T. Assiotis, N. O'Connell and J. Warren, *Interlacing diffusions*, Séminaire de Probabilités L, Lecture Notes in Mathematics 2252 (2019), 301–380.
+- T. Assiotis, *Random entire functions from random polynomials with real zeros*, Advances in Mathematics 410 (2022), 108701. Canonical products and the enhanced configuration correspondence are represented by the bundled random-entire compatibility library.
+- T. Assiotis, *A matrix Bougerol identity and the Hua–Pickrell measures*, Electronic Communications in Probability 23 (2018), Paper No. 7. Matrix stochastic-calculus constructions are used through the bundled Matrix Bougerol library.
+- A. Borodin and G. Olshanski, *Infinite random matrices and ergodic measures*, Communications in Mathematical Physics 223 (2001), 87–123. The Hua–Pickrell kernel comparison uses the hypergeometric formula in Theorem 2.1. [Preprint](https://www.esi.ac.at/preprints/esi973.pdf)
+- A. Ahn, *Extremal singular values of random matrix products and Brownian motion on GL(N,C)*, Probability Theory and Related Fields 187 (2023), 949–997. The introductory comparison with this independent process construction is outside this package's proved correspondence. [Preprint](https://arxiv.org/abs/2201.11809v1)
+
+The source-to-Lean declarations are listed in [CORRESPONDENCE.md](CORRESPONDENCE.md), and mathematical differences are described in [CORRECTIONS.md](CORRECTIONS.md). Software licences and retained notices are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

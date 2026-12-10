@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "historical_checks": {
+    "comparator.txt": {
+      "archival_sha256": "222f5fe761b4a84c832804178c607c19e7c5b72c8af75ffa6a8f5df39eb802d1",
+      "public_excerpt_sha256": "91df90eeb3dacfb924bb2b67f6f16a91965ca815e8f39780ea9a49b8d8121de1",
+      "editing": "Host commands and absolute paths removed. Verdict and exit-status lines retained.",
+      "original_full_log_sha256": "ca4bd55e9abc378d32a47ecb57f9c9d588cd62eab86afdc5c1fbb883901a2dfc"
+    },
+    "comparator-paranoid.txt": {
+      "archival_sha256": "895451fba031c4a3035eeb022950d9afe5bbf81f4c27606137699f8687043755",
+      "public_excerpt_sha256": "43ab2580021bdfc558ffd80b1adbb654f978258a63d1a9d4ae771b124ce66bcf",
+      "editing": "Host commands and absolute paths removed. Verdict and exit-status lines retained.",
+      "original_full_log_sha256": "5ecbe9449672d070c5a1fa7c2cb5fd6193d88e6b82eaacd27ba21b4f0ebebeb0"
+    },
+    "solution-axioms.txt": {
+      "archival_sha256": "b1141ad7197f897e5f9e64e3bd056bf3cf17ff4bad6b5a01a4ca03757aad9670",
+      "public_excerpt_sha256": "70de0117f528f1731b527acff3de8b0e73315e0d3e6060bc45b01c443523ca78",
+      "editing": "Host commands and absolute paths removed. Verdict and exit-status lines retained.",
+      "original_full_log_sha256": "b1141ad7197f897e5f9e64e3bd056bf3cf17ff4bad6b5a01a4ca03757aad9670"
+    },
+    "project-build.txt": {
+      "archival_sha256": "5d5fd25ec134084eeebe71b1129878abe8049c370ddd4baaa0a96be5f4df1900",
+      "public_excerpt_sha256": "27c9da0f9ba624a6fa082a76cb31cad51f0d2ebc21299b4b53e71f066b073762",
+      "editing": "Host commands and absolute paths removed. Verdict and exit-status lines retained.",
+      "original_full_log_sha256": "cf7b11627c4ae401cdecb2219dcd627e8970d1af40a552fad406bf28f6a9f461"
+    },
+    "solution-replay.txt": {
+      "archival_sha256": "c5970a44e9c463cdbc848457c3bcb1420f1983b2f8e8f48784dbbf47c4a5cb1c",
+      "public_excerpt_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "editing": "The successful replay had no standard output. Its exit status 0 is retained in status.tsv.",
+      "original_full_log_sha256": "c5970a44e9c463cdbc848457c3bcb1420f1983b2f8e8f48784dbbf47c4a5cb1c"
+    },
+    "status.tsv": {
+      "archival_sha256": "5fe07161261065a4c0628aa075e40487a331ce66df32ab4f4c773d23698c9c6c",
+      "public_excerpt_sha256": "5fe07161261065a4c0628aa075e40487a331ce66df32ab4f4c773d23698c9c6c",
+      "editing": "Host commands and absolute paths removed. Verdict and exit-status lines retained.",
+      "original_full_log_sha256": "5fe07161261065a4c0628aa075e40487a331ce66df32ab4f4c773d23698c9c6c"
+    },
+    "sandbox-preflight.txt": {
+      "archival_sha256": "345f8a2bd8f29148b780b44bfe0211d1e2261b736f0954e35af7d7fb5c42787b",
+      "public_excerpt_sha256": "3357b96359a00a408248a413b861ae4e754f6470647c4d9c1205addb34a5ef2c",
+      "editing": "Host commands and absolute paths removed. Verdict and exit-status lines retained."
+    }
+  },
+  "source_binding": {
+    "all_executable_source_tokens_preserved": true,
+    "comparator_statement_and_solution_tokens_preserved": true,
+    "packaged_mathematical_source_sha256": "ce27e6ccd1b8530833efaaf6acd7efe64c63aec3a5c8a8a98d903fc2f82b1fe0",
+    "fresh_packaged_build": false,
+    "method": "Lexical comparison against the historically checked source files, including bundled companion modules. Lake paths and comments were adapted."
+  },
+  "preparation_checks": {
+    "source_comparison": "3332 copied Lean files have identical executable token sequences",
+    "local_dependency_completeness": "9 bundled companion packages; all local require and manifest paths remain inside distribution",
+    "import_inventory": "3331 modules; no unresolved companion imports",
+    "comments_and_private_material": "Lexical comment and public-text scans completed; mathematical qualifications, public dependency pins and executable identifiers retained",
+    "statement_signatures": "Five Challenge and Solution signatures match established statement ledger",
+    "fresh_lean_execution": false,
+    "documentation_links": "All relative documentation links resolve",
+    "shell_scripts": "bash -n passed for both scripts",
+    "lean_source_contracts": "3333 Lean files match recorded executable-token contracts; non-comment layout and comment newline positions preserved"
+  }
+}
