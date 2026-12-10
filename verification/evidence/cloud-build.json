@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "checked_source_commit": "466239f1e8fcc7c531630b15d72a062d21fbd222",
+  "date": "2026-12-10",
+  "environment": {
+    "system": "Linux",
+    "architecture": "x86_64",
+    "lean_num_threads": 2,
+    "public_cache_access": "read-only sandbox mounts"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "public_dependencies": [
+    {
+      "package": "mathlib",
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    },
+    {
+      "package": "plausible",
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    },
+    {
+      "package": "LeanSearchClient",
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    },
+    {
+      "package": "importGraph",
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    },
+    {
+      "package": "proofwidgets",
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    },
+    {
+      "package": "aesop",
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    },
+    {
+      "package": "Qq",
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    },
+    {
+      "package": "batteries",
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    },
+    {
+      "package": "Cli",
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "kind": "Pinned public source copy with a read-only standard cache"
+    }
+  ],
+  "input_isolation": {
+    "fresh_remote_checkout": true,
+    "source_commit_payload_byte_agreement": true,
+    "prebuilt_project_or_companion_artifacts": 0,
+    "inherited_lean_path_overrides": {
+      "LEAN_PATH": false,
+      "LEAN_SRC_PATH": false,
+      "LEAN_SYSROOT": false,
+      "ELAN_TOOLCHAIN": false,
+      "LAKE_PACKAGES": false,
+      "LAKE_HOME": false
+    },
+    "public_dependency_cache_policy": "Pinned public source copies with standard caches enforced read-only by the build sandbox.",
+    "read_only_public_cache_probe": true,
+    "seeded_public_cache_namespaces": {
+      "mathlib": {
+        "Cache": 18,
+        "Mathlib": 3932
+      },
+      "plausible": {
+        "Plausible.olean": 1,
+        "Plausible": 12
+      },
+      "LeanSearchClient": {
+        "LeanSearchClient.olean": 1,
+        "LeanSearchClient": 3
+      },
+      "importGraph": {
+        "ImportGraph": 35
+      },
+      "proofwidgets": {
+        "ProofWidgets": 13
+      },
+      "aesop": {
+        "Aesop.olean": 1,
+        "Aesop": 131
+      },
+      "Qq": {
+        "Qq.olean": 1,
+        "Qq": 13
+      },
+      "batteries": {
+        "Batteries": 74
+      },
+      "Cli": {}
+    }
+  },
+  "commands": [
+    {
+      "name": "toolchain",
+      "command": [
+        "lean",
+        "--version"
+      ],
+      "start": "2026-12-10T13:30:53.785896+00:00",
+      "end": "2026-12-10T13:30:53.844211+00:00",
+      "elapsed_seconds": 0.058,
+      "exit_status": 0,
+      "raw_log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+    },
+    {
+      "name": "source-contracts-before",
+      "command": [
+        "python3",
+        "-B",
+        "verification/check.py"
+      ],
+      "start": "2026-12-10T13:30:53.844641+00:00",
+      "end": "2026-12-10T13:31:11.547151+00:00",
+      "elapsed_seconds": 17.703,
+      "exit_status": 0,
+      "raw_log_sha256": "08ccbcfa8d850e22d053e4e6c27f0d1bdf4a917c6fc41bd75f74ff5551f2fa3a"
+    },
+    {
+      "name": "cache-get",
+      "command": [
+        "lake",
+        "exe",
+        "cache",
+        "get",
+        "GLNSpde.lean",
+        "GLNSpdeISDE.lean"
+      ],
+      "start": "2026-12-10T13:31:11.547476+00:00",
+      "end": "2026-12-10T13:31:49.221982+00:00",
+      "elapsed_seconds": 37.675,
+      "exit_status": 1,
+      "raw_log_sha256": "a03d000066fd9f367770c90ecd31dc129789f394529f4bb67e88f637fb2cc14b"
+    },
+    {
+      "name": "project-build",
+      "command": [
+        "lake",
+        "--no-cache",
+        "build"
+      ],
+      "start": "2026-12-10T13:31:49.228857+00:00",
+      "end": "2026-12-10T14:38:06.945299+00:00",
+      "elapsed_seconds": 3977.716,
+      "exit_status": 0,
+      "raw_log_sha256": "cf6faddf845c04231098ee84f768493c9b8af5d12428cf8724b0543990c2c81a"
+    },
+    {
+      "name": "receiving-checks",
+      "command": [
+        "lake",
+        "--no-cache",
+        "build",
+        "CheckpointChecks",
+        "+Solution"
+      ],
+      "start": "2026-12-10T14:38:06.946787+00:00",
+      "end": "2026-12-10T14:38:40.790001+00:00",
+      "elapsed_seconds": 33.843,
+      "exit_status": 0,
+      "raw_log_sha256": "2934e449fe6b7f1e56fd896c7d9308a506669377d0e1cd0eac5fcb7ac05fa6f9"
+    },
+    {
+      "name": "statement-consumer",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "verification/Check.lean"
+      ],
+      "start": "2026-12-10T14:38:40.792909+00:00",
+      "end": "2026-12-10T14:38:45.861780+00:00",
+      "elapsed_seconds": 5.069,
+      "exit_status": 0,
+      "raw_log_sha256": "977df032ed5f51414866b8c448830133322f9fb405675fabe341edfe27d91783"
+    },
+    {
+      "name": "source-contracts-after",
+      "command": [
+        "python3",
+        "-B",
+        "verification/check.py"
+      ],
+      "start": "2026-12-10T14:38:45.862284+00:00",
+      "end": "2026-12-10T14:39:04.062515+00:00",
+      "elapsed_seconds": 18.2,
+      "exit_status": 0,
+      "raw_log_sha256": "08ccbcfa8d850e22d053e4e6c27f0d1bdf4a917c6fc41bd75f74ff5551f2fa3a"
+    }
+  ],
+  "build_summaries": {
+    "project-build": "Build completed successfully (6658 jobs).",
+    "receiving-checks": "Build completed successfully (6676 jobs)."
+  },
+  "warning_prefixed_diagnostics": {
+    "project-build": 901,
+    "receiving-checks": 903,
+    "statement-consumer": 0
+  },
+  "compiled_root_olean_count": 550,
+  "compiled_companion_olean_counts": {
+    "orbitalBetaRandomEntireCompat": 98,
+    "matrixBougerol": 265,
+    "leanInterlacingDiffusions": 105,
+    "leanISDE": 448,
+    "lean-orbital-beta": 264,
+    "lean-inverse-Wishart": 41,
+    "laguerrePilot": 439,
+    "huaPickrellDiffusions": 121,
+    "cauchyMoments": 107
+  },
+  "tracked_source_files_changed_during_build": [],
+  "post_build_source_and_path_checks": {
+    "source_commit": "466239f1e8fcc7c531630b15d72a062d21fbd222",
+    "declared_search_paths_only": true,
+    "lean_search_path_entries": 20,
+    "public_dependency_source_checks": [
+      {
+        "name": "mathlib",
+        "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "tracked_sources_unchanged": true
+      },
+      {
+        "name": "plausible",
+        "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+        "tracked_sources_unchanged": true
+      },
+      {
+        "name": "LeanSearchClient",
+        "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+        "tracked_sources_unchanged": true
+      },
+      {
+        "name": "importGraph",
+        "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+        "tracked_sources_unchanged": true
+      },
+      {
+        "name": "proofwidgets",
+        "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+        "tracked_sources_unchanged": true
+      },
+      {
+        "name": "aesop",
+        "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+        "tracked_sources_unchanged": true
+      },
+      {
+        "name": "Qq",
+        "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+        "tracked_sources_unchanged": true
+      },
+      {
+        "name": "batteries",
+        "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+        "tracked_sources_unchanged": true
+      },
+      {
+        "name": "Cli",
+        "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+        "tracked_sources_unchanged": true
+      }
+    ],
+    "no_private_companion_packages_in_external_package_directory": true,
+    "reviewed_lean_sources_byte_equal": 3333
+  },
+  "statement_and_axiom_consumer": {
+    "file": "verification/Check.lean",
+    "reports": [
+      {
+        "declaration": "GLNComparator.theorem14",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "GLNComparator.matrixIdentification",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "GLNComparator.theorem16RiderValko",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "GLNComparator.theorem16Cauchy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "GLNComparator.proposition18",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "GLNSpde.theorem14_proved",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "GLNSpde.theorem16_proved",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "GLNSpde.proposition18_proved",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  "preceding_configuration_failure": {
+    "source_commit": "b3babd7b0dfaa1017756b4ce6b1d0c5b0242fb09",
+    "cache_exit_status": 1,
+    "build_exit_status": 1,
+    "reason": "Lake JSON Name parsing rejected unquoted hyphenated package identifiers before Lean compilation.",
+    "repair": "Correct identifier quoting in four Lake manifests; no dependency revision or Lean source changed."
+  },
+  "preceding_capacity_failure": {
+    "source_commit": "466239f1e8fcc7c531630b15d72a062d21fbd222",
+    "build_exit_status": 1,
+    "reason": "The isolated filesystem exhausted its capacity; no successful build verdict was recorded.",
+    "raw_build_log_sha256": "74971f184f96c00b6c88dc37e0fbaef425cb1e71b5010d0f2d8018c9d920f44f",
+    "repair": "Use enforced read-only standard public caches with fresh project and companion output directories."
+  },
+  "cache_download_limitation": "The selective cache-get command returned exit 1 after HTTP CONNECT 403 responses. The build used the pinned read-only public caches instead.",
+  "optional_comparator_run": false,
+  "optional_independent_kernel_run": false,
+  "github_actions_used": false
+}

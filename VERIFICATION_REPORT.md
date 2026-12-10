@@ -14,4 +14,22 @@ The public evidence files are concise excerpts of the retained historical logs. 
 
 Completed lightweight checks cover executable-token preservation for all 3,333 Lean files, including non-comment layout and comment newline positions, local companion paths and import completeness, public dependency pins, the exact five challenge and solution signatures, isolated challenge placeholders, file inventory and hashes, documentation links and prohibited material. The results are recorded in the source-binding evidence. Static dependency checks cover source availability and path consistency. They do not establish successful Lake elaboration or compilation of the bundled configuration.
 
-A clean Lean build of this packaged snapshot has not been run. Comparator, standalone proof-export replay and independent kernel runs have not been repeated for the bundled local dependency arrangement. The historical successful runs apply to their recorded input sources through the executable-source correspondence above. The shell verification scripts are provided for reproducing Lean verification on the packaged snapshot.
+## Clean Cloud build — 10 December 2026
+
+The tested source commit is `466239f1e8fcc7c531630b15d72a062d21fbd222`. A fresh remote checkout was built on Linux x86_64 with Lean 4.35.0, compiler `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`, and `LEAN_NUM_THREADS=2`. The toolchain and all dependency revisions are unchanged. Every required companion source came from the distribution. No project or companion compiled artifacts were seeded. Public dependency sources were copied at their exact pins, with standard public caches enforced read-only by the build sandbox.
+
+| Command | Exit status | Seconds |
+| --- | ---: | ---: |
+| `lake exe cache get GLNSpde.lean GLNSpdeISDE.lean` | 1 | 37.675 |
+| `lake --no-cache build` | 0 | 3977.716 |
+| `lake --no-cache build CheckpointChecks +Solution` | 0 | 33.843 |
+| `lake env lean verification/Check.lean` | 0 | 5.069 |
+| `python3 -B verification/check.py` | 0 | 18.2 |
+
+The ordinary build reported: Build completed successfully (6658 jobs). The additional receiving checks and solution module reported: Build completed successfully (6676 jobs). Existing diagnostics were retained. The statement consumer elaborated the recorded examples and printed the transitive axioms of all five solution exports and three main library exports. Each report listed only `propext`, `Classical.choice` and `Quot.sound`. This was ordinary Lean elaboration and axiom inspection, not a standalone kernel replay.
+
+The selective cache-download step failed with HTTP CONNECT 403 responses; it is not recorded as a successful fetch. The successful build used the exact pinned public caches with read-only access. An earlier checkout of `b3babd7b0dfaa1017756b4ce6b1d0c5b0242fb09` stopped before Lean compilation because Lake rejected the JSON spelling of two hyphenated package identifiers. Quoting those identifiers in four manifests resolved the configuration error. An intervening build of the corrected source exhausted its isolated filesystem and returned exit 1; it supplied no successful build verdict. The fresh retry used the read-only cache arrangement above. No Lean source, mathematical statement, proof or dependency revision changed.
+
+The source inventory, five exact statement contracts, isolated challenge placeholders and local companion/import checks passed before and after compilation. Tracked source files were unchanged by the build. Post-build checks also confirmed the declared Lean search paths, the pinned public source revisions, and byte equality of all 3,333 Lean files with the recorded source contracts. [Build record](verification/evidence/cloud-build.json) · [Command results](verification/evidence/cloud-build.txt) · [Statement and axiom output](verification/evidence/cloud-statement-axioms.txt)
+
+Comparator, standalone proof-export replay and independent kernel checkers were not rerun for this build. Their historical results above retain their original source binding and qualifications. No GitHub Actions workflow was used. Compilation checks the implemented statements; the paper correspondence and explicit mathematical premises remain those in CORRESPONDENCE.md and CORRECTIONS.md.

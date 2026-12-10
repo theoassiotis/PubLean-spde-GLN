@@ -48,7 +48,8 @@
     "comparator_statement_and_solution_tokens_preserved": true,
     "packaged_mathematical_source_sha256": "ce27e6ccd1b8530833efaaf6acd7efe64c63aec3a5c8a8a98d903fc2f82b1fe0",
     "fresh_packaged_build": false,
-    "method": "Lexical comparison against the historically checked source files, including bundled companion modules. Lake paths and comments were adapted."
+    "method": "Lexical comparison against the historically checked source files, including bundled companion modules. Lake paths and comments were adapted.",
+    "record_scope": "Historical source binding before the clean Cloud build recorded in cloud-build.json."
   },
   "preparation_checks": {
     "source_comparison": "3332 copied Lean files have identical executable token sequences",
@@ -60,5 +61,9 @@
     "documentation_links": "All relative documentation links resolve",
     "shell_scripts": "bash -n passed for both scripts",
     "lean_source_contracts": "3333 Lean files match recorded executable-token contracts; non-comment layout and comment newline positions preserved"
+  },
+  "clean_build_evidence": {
+    "record": "cloud-build.json",
+    "checked_source_commit": "466239f1e8fcc7c531630b15d72a062d21fbd222"
   }
 }

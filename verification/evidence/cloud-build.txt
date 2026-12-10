@@ -1,0 +1,49 @@
+Clean Cloud source build, 10 December 2026
+Checked source commit: 466239f1e8fcc7c531630b15d72a062d21fbd222
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+Fresh remote checkout; no seeded project or companion compiled artifacts.
+Only pinned standard public dependency caches, enforced read-only, were used.
+
+$ lean --version
+Exit status: 0
+Elapsed seconds: 0.058
+
+$ python3 -B verification/check.py
+Exit status: 0
+Elapsed seconds: 17.703
+PASS inventory and hashes (3412 files)
+PASS executable source contracts (3333 Lean files)
+PASS local dependency paths, public revisions and import closure (3331 modules)
+PASS five exact statement contracts and isolated challenge placeholders
+
+$ lake exe cache get GLNSpde.lean GLNSpdeISDE.lean
+Exit status: 1
+Elapsed seconds: 37.675
+
+$ lake --no-cache build
+Exit status: 0
+Elapsed seconds: 3977.716
+Build completed successfully (6658 jobs).
+
+$ lake --no-cache build CheckpointChecks +Solution
+Exit status: 0
+Elapsed seconds: 33.843
+Build completed successfully (6676 jobs).
+
+$ lake env lean verification/Check.lean
+Exit status: 0
+Elapsed seconds: 5.069
+
+$ python3 -B verification/check.py
+Exit status: 0
+Elapsed seconds: 18.2
+PASS inventory and hashes (3412 files)
+PASS executable source contracts (3333 Lean files)
+PASS local dependency paths, public revisions and import closure (3331 modules)
+PASS five exact statement contracts and isolated challenge placeholders
+
+The cache download returned HTTP CONNECT 403 and was not a successful fetch.
+The actual build used the pinned standard public caches with enforced read-only access.
+No Comparator, standalone proof-export replay or independent kernel checker was run.
+Raw-log SHA256 digests and source-bound results are recorded in cloud-build.json.
